@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MT e filhos",
+  title: "MP e filhos",
   description: "E-Commerce de produtos de vestuário e acessório",
 };
 
